@@ -3,7 +3,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
 const read = (p, e = 'utf8') => readFile(new URL(p, root), e);
 const parts = [];
-for (const f of ['docx', 'lexicon', 'extract', 'align', 'check', 'app']) {
+for (const f of ['docx', 'lexicon', 'extract', 'align', 'clauses', 'check', 'app']) {
   const s = await read(`src/${f}.js`);
   parts.push(`// ---- ${f}.js ----\n` + s.replace(/^import .*;\n/gm, '').replace(/^export /gm, ''));
 }

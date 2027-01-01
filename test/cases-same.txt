@@ -177,3 +177,113 @@ SWIFT代码：BKCHCNBJ300|SWIFT Code: BKCHCNBJ300
 利率为3%到5%|Interest of 3 to 5 percent
 8.6%|8.6
 截止六四|As of June 4
+# 合同条款：上下限、含税、频率、应/可、先后、计量单位、主体
+卖方应在收到货款后10日内发货。|The Seller shall ship the goods within 10 days after receipt of payment.
+买方应于货到后7日内付款，逾期每日按0.05%计收违约金。|The Buyer shall pay within 7 days of arrival; late payments accrue liquidated damages of 0.05% per day.
+最低起订量为500件，单次订单不超过5,000件。|The minimum order quantity is 500 pieces, and no single order shall exceed 5,000 pieces.
+试用期不超过六个月。|The probation period shall be six months or less.
+甲方应当向乙方支付服务费。|Party B shall be paid a service fee by Party A.
+乙方应收到甲方的书面通知。|Party A shall give Party B written notice.
+甲方应支付的款项由乙方开具发票。|Party B shall issue an invoice for the amounts payable by Party A.
+乙方违约的，甲方可以解除合同并要求赔偿。|Party A may terminate the Contract and claim damages if Party B is in breach.
+乙方逾期交货的，应向甲方支付违约金。|If Party B is late in delivery, it shall pay liquidated damages to Party A.
+因乙方原因造成延误的，乙方应承担责任。|Party B shall be liable for any delay attributable to it.
+本合同可由双方书面修改。|This Contract may be amended by the parties in writing.
+双方应尽力友好协商；协商不成的，可向法院起诉。|The parties shall endeavour to settle disputes amicably, failing which either party may bring a lawsuit.
+任何一方可提前30日书面通知解除本合同。|Either party may terminate this Contract by giving at least 30 days' prior written notice.
+甲方应至少提前30日通知乙方。|Party A shall give Party B no less than 30 days' notice.
+租金按月支付，每年1月调整一次。|Rent is payable monthly and adjusted in January each year.
+年租金为12万元，按月支付。|The annual rent is RMB 120,000, payable in monthly instalments.
+管理费按每季度5,000元收取。|The management fee is RMB 5,000 per quarter.
+以上价格均含13%增值税。|The above prices include 13% VAT.
+单价为不含税价格，增值税另计。|Unit prices are exclusive of VAT, which shall be charged separately.
+本合同总价为含税价，不含税金额为100万元。|The total price is tax inclusive; the amount excluding tax is RMB 1 million.
+货物毛重不得超过25公斤。|The gross weight of the goods shall not exceed 25 kg.
+板材厚度为12毫米，宽1.2米。|The sheet is 12 mm thick and 1.2 m wide.
+储存温度为-20℃至-15℃。|Storage temperature: -20°C to -15°C.
+储存温度为2-8℃。|Store at 2-8°C.
+室内温度应保持在18℃以上。|The indoor temperature shall be kept at no lower than 18°C.
+甲方出资600万元，占股60%；乙方出资400万元，占股40%。|Party A contributes RMB 6 million for 60% of the equity, and Party B contributes RMB 4 million for 40%.
+甲方持有60%股权，乙方持有40%股权。|60% of the equity is held by Party A and 40% by Party B.
+首付款30%，第二期付款40%，第三期付款30%。|A down payment of 30%, a second payment of 40% and a third payment of 30%.
+第一期付款100万元，第二期付款200万元。|RMB 1 million is payable as the first instalment and RMB 2 million as the second instalment.
+乙方应于验收合格后交付质保文件。|Party B shall hand over the warranty documents upon acceptance.
+甲方应在付款前收到发票。|Party A must receive the invoice before making payment.
+合同签订后，乙方应先提交计划，甲方确认后开工。|After signing, Party B shall first submit a plan, and work begins once Party A confirms.
+本合同到期前30日，双方可协商续签。|The parties may negotiate renewal 30 days before expiry of this Contract.
+保密义务在合同终止后继续有效。|The confidentiality obligations shall survive termination of this Contract.
+承租人应按时缴纳水电费，出租人不承担。|The Tenant shall pay utilities on time; the Landlord bears no responsibility.
+出租人应负责房屋的结构维修。|Structural repairs to the premises shall be the responsibility of the Landlord.
+承租人不得擅自转租。|The Lessee shall not sublet without authorization.
+未经出租人同意，承租人不得转租。|No subletting by the Tenant is permitted without the Landlord's consent.
+借款人应按月付息，到期还本。|The Borrower shall pay interest monthly and repay the principal at maturity.
+贷款人有权提前收回贷款。|The Lender shall have the right to accelerate the loan.
+员工可以享受每年10天的带薪年假。|Employees shall enjoy 10 days of paid annual leave.
+乙方可以分包部分工程。|Subcontracting of part of the works by Party B is allowed.
+投标人应具备相应资质。|Bidders must hold the relevant qualifications.
+相应的损失由违约方承担。|The breaching party shall bear the corresponding losses.
+对应的条款可能变更。|The corresponding terms may change.
+供应商可供应500公斤原料。|The supplier can supply 500 kg of raw material.
+公司应于每月10日前发放上月工资。|The Company shall pay the previous month's wages by the 10th day of each month.
+每日工作时间不超过8小时，每周不超过40小时。|Working hours shall not exceed 8 hours a day and 40 hours a week.
+迟延履行超过30日的，守约方可以解除合同。|If the delay exceeds 30 days, the non-breaching party may terminate the Contract.
+注册资本不低于人民币1000万元。|The registered capital shall be RMB 10 million or more.
+乙方最多可申请两次延期。|Party B may apply for an extension no more than twice.
+违约金最高不超过合同总额的10%，最低不少于1万元。|Liquidated damages shall be capped at 10% of the contract value and shall not be less than RMB 10,000.
+面积不少于100平方米。|The area shall be at least 100 sq m.
+房屋建筑面积为120平方米，层高3米。|The premises have a floor area of 120 square meters and a ceiling height of 3 m.
+投资额约500万元。|The investment is about RMB 5m.
+交货期应不晚于2026年5月1日。|Delivery shall take place by May 1, 2026 at the latest.
+甲方应在乙方交货之后、付款之前验收货物。|Party A shall inspect the goods after delivery by Party B and before payment.
+甲方签字后生效。|It becomes effective once signed by Party A.
+验收合格后30日内支付尾款。|The balance shall be paid within 30 days of acceptance.
+签订合同前，乙方应提交保函。|Party B shall submit a guarantee before the Contract is signed.
+货款应在发货前付清。|Payment shall be made in full prior to shipment.
+甲方未按时付款的，乙方有权停工。|Should Party A fail to pay on time, Party B is entitled to suspend work.
+因甲方未提供图纸导致乙方延误的，工期顺延。|Where Party B is delayed because drawings were not provided by Party A, the schedule shall be extended.
+受让方应向转让方支付价款5亿元。|The Transferee shall pay the Transferor RMB 500 million.
+被许可方应每季度向许可方支付许可费。|The Licensee shall pay royalties to the Licensor on a quarterly basis.
+买方可自行选择承运人。|The Buyer may choose the carrier at its own discretion.
+利率每年调整一次。|The interest rate is adjusted annually.
+每年应付利息100元。|Interest of RMB 100 is payable each year.
+员工须知：应佩戴工牌。|Notice to employees: badges are to be worn.
+缴费期限：每月5日至10日。|Payment window: the 5th to the 10th of every month.
+甲方应于每月5日前支付租金。逾期的，乙方可以收取滞纳金。|Party A shall pay the rent before the 5th day of each month. Party B may charge a late fee for overdue payment.
+乙方应对商业秘密保密。未经许可不得披露。甲方可以随时检查。|Party B shall keep trade secrets confidential. No disclosure is allowed without permission. Party A may carry out inspections at any time.
+甲方负责办理许可证，乙方应予以配合。|Party A is responsible for obtaining the permits with the cooperation of Party B.
+乙方应赔偿甲方因此遭受的损失，但甲方应及时通知。|Party B shall indemnify Party A for the resulting losses, provided that Party A gives prompt notice.
+若乙方未能交货，甲方应有权取消订单。|If delivery is not made by Party B, Party A shall be entitled to cancel the order.
+自交付之日起，风险由卖方转移至买方。|Risk passes from the Seller to the Buyer upon delivery.
+卖方违约的，买方有权拒收货物。|The Buyer is entitled to reject the goods in the event of the Seller's default.
+如买方逾期付款，卖方可暂停发货。|The Seller may suspend shipment if the Buyer is late in payment.
+卖方逾期交货超过15日，买方可解除合同。|Where the Seller's delay exceeds 15 days, the Buyer may terminate the Contract.
+保险金额不低于发票金额的110%。|Insurance shall cover at least 110% of the invoice value.
+股东人数不得超过50人。|The number of shareholders may not exceed 50.
+年满18周岁以上的员工。|Employees aged 18 or above.
+注册资本最低限额为3万元。|The minimum registered capital is RMB 30,000.
+价格自签订之日起90日内有效。|Prices are valid for 90 days from the date of signing.
+质保期自验收之日起不少于24个月。|The warranty period shall run for no less than 24 months from acceptance.
+乙方应在甲方付款后3日内开票。|Party B shall issue the invoice within 3 days after Party A makes payment.
+付款后不予退款。|Payments are non-refundable once made.
+发货前7日，卖方应通知买方。|The Seller shall notify the Buyer seven days in advance of shipment.
+员工应提前3天申请休假，经理可酌情批准。|Employees shall apply for leave 3 days in advance, and the manager may approve at their discretion.
+年度审计由会计师事务所每年进行。|The annual audit is conducted every year by an accounting firm.
+日租金为500元，按天计算。|The rent is RMB 500 per day, calculated on a daily basis.
+每逾期一日，按未付款项的0.1%支付违约金。|Liquidated damages of 0.1% of the unpaid amount shall accrue for each day of delay.
+每两周召开一次例会。|A regular meeting is held every two weeks.
+每半年付款一次。|Payment is made semi-annually.
+税前年薪为30万元。|The annual salary is RMB 300,000 before tax.
+本报价包含运费，但不包含税费。|This quotation includes freight but excludes taxes.
+所有款项均不含税。|All amounts are stated net of tax.
+管道长度为500米，直径为50毫米。|The pipe is 500 metres long with a diameter of 50mm.
+电缆规格：3米/根，共100根。|Cable: 3 m each, 100 pieces.
+每箱净重10千克，共20箱。|Net weight: 10 kgs per carton, 20 cartons in total.
+货物总重5吨（5,000公斤）。|The total weight is 5 metric tons (5,000 kg).
+甲方承担70%的费用，乙方承担30%的费用。|The costs shall be borne 70% by Party A and 30% by Party B.
+第一年租金为10万元，第二年租金为11万元。|The rent is RMB 100,000 for the first year and RMB 110,000 for the second year.
+出租人可以在合同期满后收回房屋。|The Landlord may take back the premises upon expiry of the term.
+最高温度不得超过40摄氏度。|The maximum temperature shall not exceed 40 degrees Celsius.
+乙方须于5月1日前完工，否则甲方可扣款。|Party B must complete the works by May 1, failing which Party A may make deductions.
+本条款适用于5年以上的合同。|This clause applies to contracts of more than 5 years.
+合同金额在100万元以下的，无须审批。|No approval is required for contracts of less than RMB 1 million.
+受托方应每季度提交报告。|The agent shall submit quarterly reports.
