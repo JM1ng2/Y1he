@@ -1,11 +1,13 @@
 // 核对规则。输入两份已解析的文档，输出逐段对照和问题清单。
 import { extractFacts, factMatches, currencyMatches, normalize } from './extract.js';
 import { alignBlocks, textSize } from './align.js';
+import { checkClauses } from './clauses.js';
 
 export const TYPES = {
   missing: '疑似漏译', extra: '疑似多出', number: '数字', date: '日期时间', percent: '百分比',
   currency: '币种', unit: '时间单位', id: '编号网址', inner: '前后不符', negation: '否定', term: '术语',
   untranslated: '未翻译', length: '长短异常', label: '条款号', punct: '标点',
+  bound: '上下限', tax: '含税', order: '先后', freq: '频率', modal: '应/可', measure: '计量单位', party: '主体', swap: '数字对调',
 };
 const KIND = { n: 'number', f: 'number', p: 'percent', d: 'date', t: 'date', q: 'date', id: 'id' };
 const NAME = { number: '数字', percent: '百分比', date: '日期/时间', id: '编号或网址' };
@@ -327,6 +329,7 @@ export function compareDocs(source, target, { glossary = [] } = {}) {
     const inner = r.issues.filter(x => x.type === 'inner').flatMap(x => [...x.src.map(p => 's' + p), ...x.tgt.map(p => 't' + p)]);
     r.issues = r.issues.filter(x => x.type !== 'number' || (x.src.length && x.tgt.length) || ![...x.src.map(p => 's' + p), ...x.tgt.map(p => 't' + p)].some(k => inner.includes(k)));
     checkNegation(Z, E, srcZh, add);
+    checkClauses(Z, E, srcZh, add);
     checkTerms(Z, E, srcZh, glossary, add);
     checkTarget(B, !srcZh, A, add);
     if (A.label && B.label && /^\d/.test(A.label.value) && /^\d/.test(B.label.value) && A.label.value !== B.label.value) {
