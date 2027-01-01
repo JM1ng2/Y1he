@@ -1,0 +1,19 @@
+{
+    "name": "yihe",
+    "version": "0.1.0",
+    "description": "译核：中英双语 Word 文件核对，本地运行，不上传",
+    "type": "module",
+    "license": "AGPL-3.0-only",
+    "author": "JM1ng2",
+    "repository": "github:JM1ng2/Y1he",
+    "bin": {
+        "yihe": "cli.js"
+    },
+    "engines": {
+        "node": ">=20.12"
+    },
+    "scripts": {
+        "test": "node --test",
+        "build": "node scripts/build.mjs"
+    }
+}

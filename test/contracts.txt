@@ -1,0 +1,68 @@
+# 虚构合同，意译风格。格式：中文|英文。空行分隔不同合同
+房屋租赁合同|Lease Agreement
+出租方（甲方）：上海恒岳置业有限公司|Landlord (Party A): Shanghai Hengyue Real Estate Co., Ltd.
+承租方（乙方）：Meridian Trading (China) Co., Ltd.|Tenant (Party B): Meridian Trading (China) Co., Ltd.
+第一条 租赁物业|Article 1 The Premises
+1.1 甲方将位于上海市静安区南京西路1266号恒隆广场二座18层1803室的物业出租给乙方作办公使用，建筑面积为326.5平方米。|1.1 Party A leases to Party B, for office use, Unit 1803, 18/F, Tower Two, Plaza 66, 1266 Nanjing West Road, Jing'an District, Shanghai, with a gross floor area of 326.5 square meters.
+1.2 该物业的房地产权证编号为沪（2019）静字不动产权第004521号。|1.2 The real estate title certificate number of the Premises is Hu (2019) Jing Zi Bu Dong Chan Quan No. 004521.
+第二条 租赁期限|Article 2 Lease Term
+2.1 租赁期为三年，自2026年9月1日起至2029年8月31日止。|2.1 The term of the lease is three years, commencing on 1 September 2026 and expiring on 31 August 2029.
+2.2 免租期为两个月，即2026年9月1日至2026年10月31日。免租期内乙方无需支付租金，但应承担物业管理费及水电费。|2.2 There is a rent-free period of two months, from 1 September 2026 to 31 October 2026, during which Party B is not required to pay rent but shall bear the property management fee and utility charges.
+2.3 乙方有意续租的，应在租赁期届满前至少六个月书面通知甲方，在同等条件下享有优先承租权。|2.3 If Party B wishes to renew the lease, it shall notify Party A in writing at least six months before the expiry of the term, and shall have a right of first refusal on equal terms.
+第三条 租金及支付方式|Article 3 Rent and Payment
+3.1 第一年月租金为人民币118,000元；自第二年起，月租金每年递增5%。|3.1 The monthly rent for the first year is RMB 118,000, increasing by 5% per annum from the second year onwards.
+3.2 租金按季度支付，乙方应于每季度首月5日前支付当季租金。|3.2 Rent is payable quarterly. Party B shall pay the rent for each quarter on or before the 5th day of the first month of that quarter.
+3.3 乙方应于本合同签订后五个工作日内向甲方支付相当于三个月租金的押金，计人民币354,000元（大写：叁拾伍万肆仟元整）。|3.3 Within five business days after signing this Agreement, Party B shall pay Party A a security deposit equal to three months' rent, being RMB 354,000 (in words: RMB Three Hundred Fifty-Four Thousand Only).
+3.4 乙方逾期支付租金的，每逾期一日，应按欠付金额的0.05%支付滞纳金；逾期超过30日的，甲方有权单方解除本合同并没收押金。|3.4 Where Party B fails to pay rent when due, a late fee of 0.05% of the outstanding amount shall accrue for each day of delay. If the delay exceeds 30 days, Party A may unilaterally terminate this Agreement and forfeit the deposit.
+第四条 使用与维修|Article 4 Use and Maintenance
+4.1 未经甲方事先书面同意，乙方不得改变物业用途，不得转租或分租。|4.1 Without the prior written consent of Party A, Party B shall not change the use of the Premises, nor sublet all or any part of them.
+4.2 物业主体结构由甲方负责维修。甲方应在接到乙方报修通知后48小时内安排维修。|4.2 Party A is responsible for repairs to the main structure of the building and shall arrange for repairs within 48 hours of being notified by Party B.
+4.3 乙方可自费进行装修，但装修方案须经甲方审批，且不得破坏承重结构。|4.3 Party B may fit out the Premises at its own expense, provided that the fit-out plan is approved by Party A and no load-bearing structure is damaged.
+第五条 合同终止|Article 5 Termination
+5.1 任何一方提前终止本合同的，应提前九十日书面通知对方，并向对方支付相当于两个月租金的违约金。|5.1 A party that terminates this Agreement early shall give the other party ninety days' written notice and pay the other party liquidated damages equivalent to two months' rent.
+5.2 租赁期满或合同终止后，甲方应在乙方交还物业之日起十五日内无息退还押金。|5.2 Upon expiry or termination, Party A shall refund the deposit, without interest, within fifteen days from the date on which Party B hands back the Premises.
+5.3 因地震、洪水、政府征收等不可抗力导致合同无法履行的，双方互不承担违约责任。|5.3 Neither party shall be liable for breach if performance becomes impossible owing to force majeure, such as earthquake, flood or government expropriation.
+第六条 其他|Article 6 Miscellaneous
+6.1 本合同适用中华人民共和国法律。因本合同引起的争议，任何一方均可向物业所在地人民法院提起诉讼。|6.1 This Agreement is governed by the laws of the People's Republic of China. Either party may bring any dispute arising from it before the people's court at the place where the Premises are located.
+6.2 本合同以中英文书就，两种文本如有歧义，以中文文本为准。本合同一式四份，双方各执两份。|6.2 This Agreement is written in Chinese and English; in the event of any discrepancy, the Chinese version shall prevail. It is executed in four counterparts, with each party retaining two.
+
+劳动合同书|Employment Contract
+用人单位：杭州澜川信息技术有限公司（以下简称“公司”）|Employer: Hangzhou Lanchuan Information Technology Co., Ltd. (hereinafter the "Company")
+劳动者：陈嘉宁，身份证号码：330106199208154427|Employee: Chen Jianing, ID Card No. 330106199208154427
+一、合同期限|I. Term of Contract
+本合同为固定期限劳动合同，自2026年3月16日起至2029年3月15日止，其中试用期为六个月，至2026年9月15日届满。|This is a fixed-term employment contract effective from March 16, 2026 until March 15, 2029. It includes a probation period of six months ending on September 15, 2026.
+二、工作内容和地点|II. Duties and Place of Work
+员工担任高级产品经理，工作地点为浙江省杭州市。公司可根据经营需要合理调整员工岗位，但应提前三日告知员工。|The Employee is engaged as Senior Product Manager and will be based in Hangzhou, Zhejiang Province. The Company may reasonably adjust the Employee's position to meet business needs, subject to three days' advance notice.
+三、工作时间和休假|III. Working Hours and Leave
+公司实行标准工时制，每日工作不超过8小时，每周不超过40小时。安排加班的，应依法支付加班费。|The Company applies the standard working hours system of no more than 8 hours a day and 40 hours a week. Overtime shall be compensated in accordance with the law.
+员工每年享有带薪年休假10天，未休年假可顺延至次年3月31日。|The Employee is entitled to 10 days of paid annual leave each year. Unused leave may be carried over until March 31 of the following year.
+四、劳动报酬|IV. Remuneration
+员工试用期月工资为税前28,000元，转正后为税前35,000元，于每月10日发放上月工资。|The Employee's gross monthly salary is RMB 28,000 during probation and RMB 35,000 thereafter. Wages for the preceding month are paid on the 10th of each month.
+公司可根据年度考核结果发放年终奖，金额为零至四个月基本工资不等。|Depending on the results of the annual appraisal, the Company may grant a year-end bonus ranging from zero to four months' base salary.
+五、保密与竞业限制|V. Confidentiality and Non-competition
+员工在职期间及离职后均不得泄露公司的商业秘密。|The Employee shall not disclose the Company's trade secrets, whether during employment or after leaving the Company.
+员工离职后十二个月内不得从事与公司有竞争关系的业务。竞业限制期间，公司每月按员工离职前十二个月平均工资的30%支付补偿金。|For twelve months after leaving, the Employee shall not engage in any business that competes with the Company. During that period, the Company shall pay monthly compensation equal to 30% of the Employee's average salary over the twelve months before departure.
+员工违反竞业限制约定的，应向公司支付违约金人民币50万元。|An Employee who breaches the non-competition undertaking shall pay the Company liquidated damages of RMB 500,000.
+六、合同的解除|VI. Termination
+员工提前三十日以书面形式通知公司，可以解除本合同；试用期内提前三日通知即可。|The Employee may terminate this Contract by giving the Company thirty days' written notice, or three days' notice during probation.
+员工严重违反公司规章制度的，公司可以立即解除本合同，且无需支付经济补偿。|If the Employee commits a serious breach of the Company's rules, the Company may terminate this Contract with immediate effect and without severance pay.
+七、本合同一式两份，双方各执一份，自双方签字盖章之日起生效。|VII. This Contract is made in duplicate, one for each party, and takes effect on the date it is signed and sealed by both parties.
+
+股权转让协议|Equity Transfer Agreement
+本协议由以下双方于2026年11月18日在深圳签署：|This Agreement is made in Shenzhen on this 18th day of November, 2026 between:
+鉴于：目标公司注册资本为人民币3,000万元，转让方持有其45%的股权；|WHEREAS the Target Company has a registered capital of RMB 30 million, of which the Transferor holds 45%;
+鉴于：转让方拟将其持有的目标公司20%的股权转让给受让方。|WHEREAS the Transferor intends to transfer to the Transferee a 20% equity interest in the Target Company.
+1. 转让价款|1. Consideration
+（a）标的股权的转让价款为1,250万美元，受让方应分三期支付。|(a) The consideration for the equity interest is US$12.5 million, payable by the Transferee in three installments.
+（b）首期款为转让价款的40%，即500万美元，于本协议生效后10个工作日内支付；|(b) The first installment, being 40% of the consideration or US$5 million, is payable within 10 working days after this Agreement becomes effective;
+（c）第二期款为转让价款的50%，即625万美元，于工商变更登记完成后10个工作日内支付；|(c) The second installment, being 50% of the consideration or US$6.25 million, is payable within 10 working days after completion of the change of registration with the market regulator;
+（d）余款125万美元于交割日后满一年时支付。|(d) The balance of US$1.25 million is payable on the first anniversary of the closing date.
+2. 陈述与保证|2. Representations and Warranties
+转让方保证标的股权不存在任何质押、冻结或其他权利负担。|The Transferor warrants that the equity interest is free from any pledge, freeze or other encumbrance.
+截至2025年12月31日，目标公司经审计的净资产为人民币1.86亿元，负债总额不超过人民币4,200万元。|As at December 31, 2025, the audited net assets of the Target Company were RMB 186 million and its total liabilities did not exceed RMB 42 million.
+3. 保密|3. Confidentiality
+除法律法规要求披露外，未经对方书面同意，任何一方不得披露本协议内容。保密义务自签署之日起五年内有效。|Save as required by law, neither party shall disclose the contents of this Agreement without the other's written consent. This obligation shall continue for five years from the date of signing.
+4. 违约责任|4. Liability for Breach
+受让方逾期付款超过60日的，转让方有权解除本协议，并要求受让方支付转让价款10%的违约金。|Should the Transferee be more than 60 days late in making payment, the Transferor may rescind this Agreement and claim liquidated damages of 10% of the consideration.
+5. 争议解决|5. Dispute Resolution
+凡因本协议引起的争议，均应提交深圳国际仲裁院，按照申请仲裁时该院现行有效的仲裁规则进行仲裁。仲裁裁决是终局的，对双方均有约束力。|Any dispute arising from this Agreement shall be submitted to the Shenzhen Court of International Arbitration for arbitration in accordance with its rules in force at the time of application. The award shall be final and binding on both parties.

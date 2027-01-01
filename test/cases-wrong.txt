@@ -1,0 +1,45 @@
+# 译错了，必须报出来。格式：中文|英文
+应在30日内付款。|Payment shall be made within 30 months.
+应在5个工作日内答复。|Reply within 5 days.
+有效期3年。|Valid for 3 months.
+甲方应支付50万元。|Party A shall pay RMB 50 million.
+利率为千分之五。|The rate is 5%.
+截止日期为2026年6月1日。|The deadline is January 6, 2026.
+截止日期为2026年6月1日。|The deadline is June 1, 2027.
+截止日期为6月1日。|The deadline is July 1.
+人民币100元|USD 100
+港币100元|US$100
+仲裁庭由三名仲裁员组成。|The tribunal shall consist of five arbitrators.
+上午9:00开始|Starts at 9:00 p.m.
+下午3点开始|Starts at 3 a.m.
+乙方不得分包。|Party B may subcontract.
+甲方不承担责任。|Party A shall be liable.
+严禁吸烟。|Smoking is allowed.
+按第8条执行。|In accordance with Article 9.
+按第三条执行。|In accordance with Article 4.
+三分之二以上|More than one-third
+身份证号码：310101199001011234|ID No.: 310101199001011243
+共12个月|A total of 21 months
+总价为一百二十万元。|The total price is RMB 1.02 million.
+2025年第四季度|The third quarter of 2025
+人民币叁万元整（¥300,000.00）|RMB Thirty Thousand (RMB 30,000.00)
+质保期为两年。|The warranty period is three years.
+质保期为一年。|The warranty period is two years.
+增长8.6%|Increased by 6.8%
+一式四份|In three originals
+合同编号：HT-2026-001|Contract No.: HT-2026-010
+邮箱：li@example.com|Email: l1@example.com
+乙方应当通知甲方。|Party B shall not notify Party A.
+单价5.50元|Unit price RMB 5.05
+-500|500
+附件二|Annex 3
+应提前一个月通知。|One day's notice is required.
+1月14日下午10:26|January 14, 10:26 a.m.
+型号为A380。|The model is A880.
+展览于1月13日开幕，展至3月10日。|The exhibition opens on January 10 and runs until March 10.
+展览于1月13日开幕，欢迎参加。|An exhibition opens on January 10, a free event for everyone.
+应于1月15日前交付一份报告。|A report shall be delivered before January 25.
+自3月1日起，应在3日内答复。|From March 1, a reply shall be given within 5 days.
+预付30%，余款30日内付清。|30% in advance, with the balance paid within 60 days.
+预付30%，余款30日内付清。|20% in advance, with the balance paid within 30 days.
+5月起每5天检查一次。|From May, inspections are carried out every 6 days.
